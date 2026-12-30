@@ -1,0 +1,102 @@
+[
+  {
+    "id": "TCK-1042",
+    "subject": "Unable to reset my password",
+    "description": "The reset link says it has expired even though I just requested it.",
+    "customer": "Maya Chen",
+    "category": "Account access",
+    "status": "Open",
+    "priority": "High",
+    "createdAt": "2026-12-29"
+  },
+  {
+    "id": "TCK-1041",
+    "subject": "Order confirmation never arrived",
+    "description": "I placed an order this morning but cannot find the confirmation email.",
+    "customer": "Jordan Ellis",
+    "category": "Orders",
+    "status": "In Progress",
+    "priority": "Normal",
+    "createdAt": "2026-12-29"
+  },
+  {
+    "id": "TCK-1040",
+    "subject": "App closes when I open settings",
+    "description": "The mobile app closes as soon as I tap the settings icon.",
+    "customer": "Amira Patel",
+    "category": "Mobile app",
+    "status": "Open",
+    "priority": "High",
+    "createdAt": "2026-12-28"
+  },
+  {
+    "id": "TCK-1039",
+    "subject": "Update the shipping address",
+    "description": "I moved recently and need to change the address on my latest order.",
+    "customer": "Leo Martinez",
+    "category": "Shipping",
+    "status": "Resolved",
+    "priority": "Normal",
+    "createdAt": "2026-12-28"
+  },
+  {
+    "id": "TCK-1038",
+    "subject": "Charged twice for one subscription",
+    "description": "My card statement shows two charges for this month's subscription.",
+    "customer": "Sofia Nguyen",
+    "category": "Billing",
+    "status": "In Progress",
+    "priority": "High",
+    "createdAt": "2026-12-27"
+  },
+  {
+    "id": "TCK-1037",
+    "subject": "Where can I download my invoice?",
+    "description": "I need a copy of last month's invoice for my records.",
+    "customer": "Noah Brooks",
+    "category": "Billing",
+    "status": "Open",
+    "priority": "Low",
+    "createdAt": "2026-12-27"
+  },
+  {
+    "id": "TCK-1036",
+    "subject": "Product arrived with a cracked screen",
+    "description": "The package looked fine, but the screen was cracked when I opened it.",
+    "customer": "Priya Shah",
+    "category": "Returns",
+    "status": "In Progress",
+    "priority": "High",
+    "createdAt": "2026-12-26"
+  },
+  {
+    "id": "TCK-1035",
+    "subject": "Notification preferences are not saving",
+    "description": "My email notification choices reset after I sign out and back in.",
+    "customer": "Ethan Kim",
+    "category": "Account",
+    "status": "Open",
+    "priority": "Normal",
+    "createdAt": "2026-12-26"
+  },
+  {
+    "id": "TCK-1034",
+    "subject": "Tracking page has not updated",
+    "description": "The tracking page has shown the same status for three days.",
+    "customer": "Grace Wilson",
+    "category": "Shipping",
+    "status": "Resolved",
+    "priority": "Normal",
+    "createdAt": "2026-12-25"
+  },
+  {
+    "id": "TCK-1033",
+    "subject": "How do I change my plan?",
+    "description": "I would like to compare plans before my next renewal date.",
+    "customer": "Omar Hassan",
+    "category": "Subscription",
+    "status": "Open",
+    "priority": "Low",
+    "createdAt": "2026-12-25"
+  }
+]

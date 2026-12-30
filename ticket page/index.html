@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f5f7fb" />
+    <title>Support tickets</title>
+  </head>
+  <body>
+    <main class="page">
+      <header class="page-header">
+        <div>
+          <p class="eyebrow">JBB SUPPORT DESK</p>
+          <h1>Support tickets</h1>
+          <p class="intro">A snapshot of what customers need help with.</p>
+        </div>
+        <span class="ticket-count" id="ticket-count">Loading…</span>
+      </header>
+      <p class="notice" id="ticket-message" role="status" aria-live="polite">
+        Loading tickets…
+      </p>
+      <ul class="ticket-list" id="ticket-list" aria-label="Support tickets"></ul>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
